@@ -142,7 +142,7 @@ services:
     extends:
       file: common-config.yml
       service: microservice-eurekaserver-config
-
+# api gateway
   gatewayserver:
     image: "paulmridul/gatewayserver:s9"
     container_name: gatewayserver-ms
